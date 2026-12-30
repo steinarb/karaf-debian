@@ -1,7 +1,7 @@
 #!/usr/bin/make -f
 
 DISTRIBUTION = $(shell lsb_release -sr)
-VERSION = 4.4.14
+VERSION = 4.5.1
 PACKAGEVERSION = $(VERSION)-1~$(DISTRIBUTION)0
 TARBALL = apache-karaf-$(VERSION)-src.tar.gz
 URL = https://dlcdn.apache.org/karaf/$(VERSION)/$(TARBALL)
